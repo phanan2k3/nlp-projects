@@ -1,0 +1,1 @@
+"Dog bites man.", "Man bites dog.", "Dog eats meat.", "Man eats food."
